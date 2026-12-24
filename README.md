@@ -11,7 +11,7 @@ Overall, the architecture aimed to keep the application relatively simple and se
 ### Key statistics
 - 73 total participants
 - 17 participants completed all ten challenges (23.3%)
-- Participants solved an average of 5.25 challenges
+- Participants solved an average of 5.27 challenges
 - 40 participants solved at least five challenges
 
 ### Observations
@@ -30,9 +30,9 @@ Overall, the results showed good engagement, with more than half of participants
 | C1 – Hidden in Plain Sight | 65 | 89.0% |
 | C2 – Reindeer Path | 53 | 72.6% |
 | C3 – Upstream Secrets | 45 | 61.6% |
-| C4 – DNS Secrets | 31 | 42.5% |
+| C4 – DNS Secrets | 32 | 43.8% |
 | C5 – Hidden Directory | 49 | 67.1% |
-| C6 – Certificate Transparency | 21 | 28.8% |
+| C6 – Certificate Transparency | 22 | 30.1% |
 | C7 – Git History | 22 | 30.1% |
 | C8 – Network Traffic Analysis | 35 | 47.9% |
 | C9 – RSA Factorization | 21 | 28.8% |
